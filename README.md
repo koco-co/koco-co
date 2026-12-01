@@ -1,126 +1,101 @@
 <div align="center">
 
-# Koco
-
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/profile-agent-engineering-mobile.svg">
-  <img src="./assets/profile-agent-engineering.svg" width="100%" alt="Koco — Agent Engineering Systems / Harness Agent Builder：驾驭智能体，构建可验证、可复用的工程系统" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coolomi-arcade-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/coolomi-arcade-light.svg" />
+  <img alt="Coolomi — Pixel Arcade Terminal" src="./assets/coolomi-arcade-dark.svg" width="100%" />
 </picture>
 
-<p>
-Building auditable, reusable agent engineering systems across skills, plugins, QA workflows, and test generation.<br />
-构建覆盖技能、插件、QA 工作流与测试生成的可验证、可复用智能体工程系统。
-</p>
+<br /><br />
 
-<br />
-
-<a href="https://github.com/koco-co?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-Explore-61F4DC?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117"></a> <a href="https://koco-co.github.io/"><img alt="Blog" src="https://img.shields.io/badge/Blog-Enter_Sisyphus_Vale-A78BFA?style=for-the-badge&logo=hexo&logoColor=white&labelColor=0D1117"></a> <a href="mailto:kopohub@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say_Hello-FF6FAE?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117"></a>
+<a href="https://koco-co.github.io/"><img alt="Camp Blog" src="https://img.shields.io/badge/SAVE_POINT-个人博客-A78BFA?style=for-the-badge&logo=hexo&logoColor=white&labelColor=130E24" /></a>
+<a href="https://github.com/koco-co?tab=repositories"><img alt="Loot Box" src="https://img.shields.io/badge/LOOT_BOX-公开仓库-61F4DC?style=for-the-badge&logo=github&logoColor=white&labelColor=130E24" /></a>
+<a href="mailto:kopohub@gmail.com"><img alt="Send Owl" src="https://img.shields.io/badge/PING-发封邮件-FF6FAE?style=for-the-badge&logo=gmail&logoColor=white&labelColor=130E24" /></a>
 
 </div>
 
-<h2 align="center">Agent Operating Loop</h2>
+---
 
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/agent-operating-loop-mobile.svg">
-  <img src="./assets/agent-operating-loop.svg" width="100%" alt="Agent operating loop / 智能体能力链及代表系统：Learn — Sisyphus Vale、Shape — Agent Build Kit、Orchestrate — Kata、Verify — Tide" />
-</picture>
+### 🎰 `DAILY DROP` · 今日副本状态
 
-<h2 align="center">Selected Systems</h2>
-
-<a href="https://koco-co.github.io/">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/project-sisyphus-vale-mobile.svg">
-    <img src="./assets/project-sisyphus-vale.svg" width="100%" alt="Sisyphus Vale — 个人知识博客，记录软件工程、质量实践、AI 工具与长期思考" />
-  </picture>
-</a>
-
-<p align="center">
-  <a href="https://koco-co.github.io/"><img alt="Visit blog" src="https://img.shields.io/badge/Visit-Blog-61F4DC?style=flat-square&logo=hexo&logoColor=white&labelColor=111827"></a>
-  <a href="https://github.com/koco-co/koco-co.github.io"><img alt="Open repository" src="https://img.shields.io/badge/Open-Repository-61F4DC?style=flat-square&logo=github&logoColor=white&labelColor=111827"></a>
-  <a href="https://github.com/koco-co/koco-co.github.io/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/koco-co/koco-co.github.io?style=flat-square&color=61F4DC&labelColor=111827"></a>
-  <a href="https://github.com/koco-co/koco-co.github.io"><img alt="Language" src="https://img.shields.io/github/languages/top/koco-co/koco-co.github.io?style=flat-square&color=61F4DC&labelColor=111827"></a>
-  <a href="https://github.com/koco-co/koco-co.github.io/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/koco-co/koco-co.github.io?style=flat-square&color=61F4DC&labelColor=111827"></a>
-</p>
-
-<br />
-
-<a href="https://github.com/koco-co/agent-build-kit">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/project-agent-build-kit-mobile.svg">
-    <img src="./assets/project-agent-build-kit.svg" width="100%" alt="Agent Build Kit — 面向 Claude Code、Codex、ZCode 与 Pi，用于澄清想法、构建与审查 Agent Skill 和 Plugin，以及维护项目开发文档的多平台工具集" />
-  </picture>
-</a>
-
-<p align="center">
-  <a href="https://github.com/koco-co/agent-build-kit"><img alt="Open repository" src="https://img.shields.io/badge/Open-Repository-A78BFA?style=flat-square&logo=github&logoColor=white&labelColor=111827"></a>
-  <a href="https://github.com/koco-co/agent-build-kit/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/koco-co/agent-build-kit?style=flat-square&color=A78BFA&labelColor=111827"></a>
-  <a href="https://github.com/koco-co/agent-build-kit"><img alt="Language" src="https://img.shields.io/github/languages/top/koco-co/agent-build-kit?style=flat-square&color=A78BFA&labelColor=111827"></a>
-  <a href="https://github.com/koco-co/agent-build-kit/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/koco-co/agent-build-kit?style=flat-square&color=A78BFA&labelColor=111827"></a>
-  <a href="https://github.com/koco-co/agent-build-kit/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/koco-co/agent-build-kit?style=flat-square&color=A78BFA&labelColor=111827"></a>
-</p>
-
-<br />
-
-<a href="https://github.com/koco-co/kata">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/project-kata-auditable-qa-mobile.svg">
-    <img src="./assets/project-kata-auditable-qa.svg" width="100%" alt="Kata — 面向 Claude Code 与 Codex，以 Skill 和 CLI 串联需求、用例、Bug 分析、Playwright 自动化、服务器调试与知识沉淀的可复核 QA 工程工作区" />
-  </picture>
-</a>
-
-<p align="center">
-  <a href="https://github.com/koco-co/kata"><img alt="Open repository" src="https://img.shields.io/badge/Open-Repository-FF6FAE?style=flat-square&logo=github&logoColor=white&labelColor=111827"></a>
-  <a href="https://github.com/koco-co/kata/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/koco-co/kata?style=flat-square&color=FF6FAE&labelColor=111827"></a>
-  <a href="https://github.com/koco-co/kata"><img alt="Language" src="https://img.shields.io/github/languages/top/koco-co/kata?style=flat-square&color=FF6FAE&labelColor=111827"></a>
-  <a href="https://github.com/koco-co/kata/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/koco-co/kata?style=flat-square&color=FF6FAE&labelColor=111827"></a>
-  <a href="https://github.com/koco-co/kata/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/koco-co/kata?style=flat-square&color=FF6FAE&labelColor=111827"></a>
-</p>
-
-<br />
-
-<a href="https://github.com/koco-co/tide">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/project-tide-har-to-pytest-mobile.svg">
-    <img src="./assets/project-tide-har-to-pytest.svg" width="100%" alt="Tide — 将本地脱敏的浏览器 HAR 转换为符合现有项目规范的 pytest 接口测试，源码感知、逐步确认并采用失败关闭的安全设计" />
-  </picture>
-</a>
-
-<p align="center">
-  <a href="https://github.com/koco-co/tide"><img alt="Open repository" src="https://img.shields.io/badge/Open-Repository-FFD166?style=flat-square&logo=github&logoColor=white&labelColor=111827"></a>
-  <a href="https://github.com/koco-co/tide/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/koco-co/tide?style=flat-square&color=FFD166&labelColor=111827"></a>
-  <a href="https://github.com/koco-co/tide"><img alt="Language" src="https://img.shields.io/github/languages/top/koco-co/tide?style=flat-square&color=FFD166&labelColor=111827"></a>
-  <a href="https://github.com/koco-co/tide/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/koco-co/tide?style=flat-square&color=FFD166&labelColor=111827"></a>
-  <a href="https://github.com/koco-co/tide/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/koco-co/tide?style=flat-square&color=FFD166&labelColor=111827"></a>
-</p>
-
-<h2 align="center">Engineering Principles</h2>
-
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/engineering-principles-mobile.svg">
-  <img src="./assets/engineering-principles.svg" width="100%" alt="工程原则：证据先行、确定性验证、人类可读产物、系统持续复用" />
-</picture>
-
-<h2 align="center">Toolchain</h2>
+<!-- DAILY_ROLL:START -->
+> 🎲 **2026-12-01 每日副本抽签** · `✦ SSR` **欧皇附体 · 全绿通关**
+>
+> - **今日 Buff**：依赖安装零冲突，CI 绿灯一路亮到底
+> - **随机掉落**：`闪闪发光的零警告 Build 徽章`
+> - **今日支线**：今天适合把积灰的想法变成能跑的 Demo
+> - **像素黑猫**：把鼠标光标当激光点追着满屏乱跑
+<!-- DAILY_ROLL:END -->
 
 <div align="center">
-
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=61F4DC">
-<img alt="Python" src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=61F4DC">
-<img alt="Playwright" src="https://img.shields.io/badge/Playwright-111827?style=for-the-badge&logo=playwright&logoColor=61F4DC">
-<img alt="pytest" src="https://img.shields.io/badge/pytest-111827?style=for-the-badge&logo=pytest&logoColor=61F4DC">
-<img alt="Codex" src="https://img.shields.io/badge/Codex-111827?style=for-the-badge&logo=openai&logoColor=A78BFA">
-<img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-111827?style=for-the-badge&logo=anthropic&logoColor=A78BFA">
-<img alt="ZCode" src="https://img.shields.io/badge/ZCode-111827?style=for-the-badge&logoColor=A78BFA">
-<img alt="Pi" src="https://img.shields.io/badge/Pi-111827?style=for-the-badge&logoColor=A78BFA">
-<img alt="Obsidian" src="https://img.shields.io/badge/Obsidian-111827?style=for-the-badge&logo=obsidian&logoColor=A78BFA">
-<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-111827?style=for-the-badge&logo=githubactions&logoColor=FF6FAE">
-
-<br /><br />
-
-𝑩𝒖𝒊𝒍𝒅 𝒖𝒔𝒆𝒇𝒖𝒍 𝒔𝒚𝒔𝒕𝒆𝒎𝒔. 𝑳𝒆𝒂𝒗𝒆 𝒂𝒖𝒅𝒊𝒕𝒂𝒃𝒍𝒆 𝒆𝒗𝒊𝒅𝒆𝒏𝒄𝒆. 𝑲𝒆𝒆𝒑 𝒍𝒆𝒂𝒓𝒏𝒊𝒏𝒈 𝒊𝒏 𝒑𝒖𝒃𝒍𝒊𝒄.
-
-<br /><br />
-
-[![GitHub](https://img.shields.io/badge/GitHub-koco--co-0D1117?style=flat-square&logo=github)](https://github.com/koco-co) [![Blog](https://img.shields.io/badge/Blog-Sisyphus_Vale-0D1117?style=flat-square&logo=hexo)](https://koco-co.github.io/) [![Email](https://img.shields.io/badge/Email-kopohub%40gmail.com-0D1117?style=flat-square&logo=gmail)](mailto:kopohub@gmail.com)
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pixel-patrol-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pixel-patrol-light.svg" />
+    <img alt="像素小恶魔黑猫巡逻条" src="./assets/pixel-patrol-dark.svg" width="100%" />
+  </picture>
 </div>
+
+### 🏕️ `SAVE POINT` · 营地存档点
+
+> 偶尔会在 [**个人博客（koco-co.github.io）**](https://koco-co.github.io/) 存个档，丢进去一些折腾笔记、奇奇怪怪的工具记录和半成品想法。
+> 代码类的玩意直接往下翻 **Pinned Repositories** 就能看到，这里就不堆墙了。
+
+---
+
+### 🕹️ `SECRET DRAWERS` · 可点开的隐藏彩蛋
+
+<details>
+<summary>👾 <b>[PRESS START]</b> 展开 Coolomi 的摸鱼自动化守则</summary>
+
+<br />
+
+1. **三小时定律**：只要一件事每周要手动点 5 分钟，就值得花 3 小时写个脚本把它干掉。
+2. **Agent 外包原则**：能丢给 Coding Agent 跑的脏活累活，绝不亲自动手——哪怕复核它的输出花了同样的时间。
+3. **开坑守恒**：每填完 1 个旧坑，脑子里至少会自动刷新 2 个更有意思的新坑。
+4. **存档第一**：在手痒准备大改配置之前，先 `git commit` 留个复活点。
+
+</details>
+
+<details>
+<summary>🎒 <b>[OPEN BAG]</b> 背包里常驻的折腾装备</summary>
+
+<br />
+
+| 装备槽 | 道具 | 词条说明 |
+| :--- | :--- | :--- |
+| **主手武器** | `Python` / `TypeScript` | 捏小脚本与奇奇怪怪工具的常备材料 |
+| **自动炮台** | `Playwright` / `pytest` | 替我点按钮、发请求、抓现场的劳模搭档 |
+| **召唤卷轴** | `Claude Code` / `Codex` / `Skills` | 吟唱 Prompt 召唤 AI 打工仔（偶尔会走神） |
+| **随身道具** | `CLI` / `GitHub Actions` | 专治各种不想开网页和懒得手动点运行的毛病 |
+
+</details>
+
+<details>
+<summary>🐈‍⬛ <b>[SECRET LOG]</b> 偷看像素黑猫今天背着你跑了什么日志</summary>
+
+```text
+[00:01:12] [BOOT]  NEKO-IMP v2.6 已上线，正在接管键盘...
+[00:04:37] [SCAN]  发现 3 个躺平超过 30 天的待办想法，已贴上「下次一定」标签
+[00:12:09] [INFO]  成功用一段 40 行脚本替代了 3 次鼠标点击（净省 -2h 48m）
+[00:18:45] [WARN]  检测到宿主试图开启第 N+1 个新仓库，已尝试拦截（拦截失败）
+[00:23:59] [LOOT]  顺走了桌角的小鱼干并留下一个绿色 Build 徽章
+[00:24:00] [IDLE]  进入省电模式，等待下次按下 Ctrl+C
+```
+
+</details>
+
+---
+
+### 🐍 `SNAKE ARENA` · 绿格子吞噬现场
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/koco-co/koco-co/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/koco-co/koco-co/output/github-contribution-grid-snake.svg" />
+    <img alt="Coolomi 贡献图贪吃蛇动画" src="https://raw.githubusercontent.com/koco-co/koco-co/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<p align="center">
+  <sub>🎮 Made for fun by <b>Coolomi</b> · 少做重复劳动，多造好玩东西</sub>
+</p>
