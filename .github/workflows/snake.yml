@@ -2,8 +2,8 @@ name: Generate Contribution Snake
 
 on:
   schedule:
-    # 每天北京时间 09:00 自动重新生成贪吃蛇贡献图
-    - cron: "0 1 * * *"
+    # 错开整点高峰队列（每天北京时间 09:23 自动重新生成贪吃蛇贡献图）
+    - cron: "23 1 * * *"
   workflow_dispatch:
   push:
     branches:

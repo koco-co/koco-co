@@ -2,8 +2,9 @@ name: Daily Arcade Roll
 
 on:
   schedule:
-    # 每天北京时间 08:30 自动刷新今日副本运势与彩蛋状态
-    - cron: "30 0 * * *"
+    # 错开 GitHub Actions 整点/半点高峰队列（北京时间 08:17 主运行 + 12:43 幂等兜底）
+    - cron: "17 0 * * *"
+    - cron: "43 4 * * *"
   workflow_dispatch:
 
 permissions:
